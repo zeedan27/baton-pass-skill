@@ -1,0 +1,12 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor & IDE directories
+.vscode/
+.idea/
+
+# Scratch & temporary directories
+.tmp/
+*.tmp
+scratch/
