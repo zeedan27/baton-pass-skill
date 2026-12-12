@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="baton-pass" width="100%" />
+</p>
+
 # baton-pass
 
 Running everything in one marathon AI chat bloats your context window, burns tokens on every turn, and degrades reasoning quality. **`baton-pass`** is a zero-dependency Markdown skill that tells your agent when to split work into a separate chat, generates a paste-ready brief for the new chat, and coordinates parallel chats through a lightweight `CHATS.md` registry. Each chat gets a numbered ID (`C01-planner`, `C02-auth-api`), explicit file-path ownership so edits never collide, and a cross-chat request inbox (`R1`, `R2`) to hand off out-of-scope bugs cleanly.
